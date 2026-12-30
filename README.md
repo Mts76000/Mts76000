@@ -1,13 +1,11 @@
-<h1 align="center">Salut 👋, je suis Mathis (Mts_76_)</h1>
+<h1 align="center">Salut 👋, je suis Mathis</h1>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=mts76000&label=Profile%20views&color=27333a&style=flat" alt="mts76000" />
-  <img src="https://img.shields.io/github/followers/mts76000?label=Followers&style=flat&color=27333a" alt="followers" />
 </p>
 
 <p align="center">
-  💻 Développeur Full-Stack passionné par le web et le mobile<br/>
-  🚀 Toujours en train d'apprendre de nouvelles technos
+  💻 Développeur Full-Stack web et mobile<br/>
 </p>
 
 <p align="center">
@@ -15,7 +13,7 @@
     <img src="https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white" />
   </a>
   <a href="https://mathis-lamotte.fr">
-    <img src="https://img.shields.io/badge/Portfolio-000000?logo=vercel&logoColor=white" />
+    <img src="https://img.shields.io/badge/WebSite-000000" />
   </a>
 </p>
 
